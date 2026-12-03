@@ -1,0 +1,3 @@
+ef-migrate.local.env
+ef-migrate.*.local.env
+artifacts/

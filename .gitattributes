@@ -1,0 +1,5 @@
+# Windows batch and config files must keep CRLF line endings
+*.bat      text eol=crlf
+*.env      text eol=crlf
+*.example  text eol=crlf
+*.md       text eol=lf
