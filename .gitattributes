@@ -1,5 +1,5 @@
-# Windows batch and config files must keep CRLF line endings
-*.bat      text eol=crlf
-*.env      text eol=crlf
-*.example  text eol=crlf
+# Windows batch and config files are stored with CRLF as-is, so raw downloads work too
+*.bat      -text
+*.env      -text
+*.example  -text
 *.md       text eol=lf
